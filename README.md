@@ -1,5 +1,7 @@
+
+
 # Percolate's Content Marketing Process (M-WIP 2.0)
-This documentation lays out Percolate's approach to content marketing. This is the process the marketing department follows to move work from concept through execution, and can be used as a reference for campaign management, business process design, or content marketing / brand editorial. This system is designed for an integrated team of 10-20 members, including creative services, but can be adapted and scaled up or down to fit the needs of your business. While it's not perfect, we've found it to be a smart, consistent, and efficient way to work, and continue to look for opportunities to improve and optimize it. While it helps if you implement this process alongside your use of [Percolate] (https://percolate.com), our hope is this document serves as a helpful reference and thought-starter for both customers and non-customers.
+This documentation lays out Percolate's approach to content marketing. This is the process the marketing department follows to move work from concept through execution, and can be used as a reference for campaign management, business process design, or content marketing / brand editorial. This system is designed for an integrated team of 10-20 members, including creative services, but can be adapted and scaled up or down to fit the needs of your business. While it's not perfect, we've found it to be a smart, consistent, and efficient way to work, and continue to look for opportunities to improve and optimize it. While it helps if you implement this process alongside your use of [Percolate](https://percolate.com), our hope is this document serves as a helpful reference and thought-starter for both customers and non-customers.
 
 If you have any questions or suggestions for improvement, please email: chris.bolman@percolate.com
 
@@ -172,5 +174,4 @@ Now our channel leads execute their distribution and media plan(s). Channel owne
 #####Owner
 Analytics Lead
 
-How did we do? The Analytics Lead is tasked with compiling reports on the effectiveness of the project based on the measurement KPI’s defined in the project scope. These reports are shared with stakeholders, the project team and wider marketing team. For larger campaigns, fill out a post-mortem analysis document (or slide presentation) and convene a one hour meeting to review and discuss it. Always look for learning and improvement opportunities, as well as any ways future work can build on past work. 
-
+How did we do? The Analytics Lead is tasked with compiling reports on the effectiveness of the project based on the measurement KPI’s defined in the project scope. These reports are shared with stakeholders, the project team and wider marketing team. For larger campaigns, fill out a post-mortem analysis document (or slide presentation) and convene a one hour meeting to review and discuss it. Always look for learning and improvement opportunities, as well as any ways future work can build on past work.
